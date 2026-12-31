@@ -2,7 +2,7 @@
 
 get in touch with nature without touching any nature
 
-[**Open it →**](https://bobbymeyer.com/posts/treegen)
+[**Open it →**](https://bobbymeyer.github.io/treegen/)
 
 ## docs
 
